@@ -5,7 +5,7 @@ const PORT = 3000;
 app.get('/', (req, res) =>{
     res.json({
         nombre: "Mario Balam",
-        Cancion_favorita: "Let Her Go"
+        album_favorita: "All the Little Lights (2012)"
     });
 });
 
